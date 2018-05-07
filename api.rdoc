@@ -1,5 +1,5 @@
 
-POST /purchase  - Registra uma nova compra
+((*POST /purchase*))  - Registra uma nova compra
 
 head {
     token (string),
@@ -18,7 +18,7 @@ return (
 )
     
 
-GET /credit   - Retorna a quantidade de créditos que o usuário tem 
+*GET /credit*   - Retorna a quantidade de créditos que o usuário tem 
 
 head {
     token (string),
