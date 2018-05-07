@@ -1,34 +1,38 @@
 Welcome to the credit_service wiki!
 
-POST /store - cria store
+POST /purchase  - Registra uma nova compra
+
 head {
-    username (string),
-    name (string),
-    password (string),
-    levels: [ { nextLevel (double), percent (double) } ]
+    token (string),
+    storeid (string),
+    cellphone (string),
+    value (double),
+    discount (double)
+    
 }
 return (
-    200,
-    400 //invalid format
+    200, 
+    400, //invalid format (cellphone, value, discount), insufficient credits
+    401, //invalid token
+    404, //store not found
+    500
 )
+    
 
+GET /credit   - Retorna a quantidade de créditos que o usuário tem 
 
-
-GET /login - retorna token da loja
 head {
-    username (string),
-    password (string)
+    token (string),
+    storeid (string),
+    cellphone (string)
 }
 return (
-    200,
-    401, //token expired, login or password incorrect
+    200, 
+    401, //invalid token
+    404, //store not found
     500
 )
 200 - (
-    string
+    double
 )
-
-PUT /level - cria/atualiza level para uma loja
-
-GET /percent  - Diz qual deve ser a porcentagem de volta
 
