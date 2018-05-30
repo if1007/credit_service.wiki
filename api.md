@@ -12,13 +12,13 @@ head {
 ```
 
 ```
-return {
+return (
     200, 
     400, //invalid format (cellphone, value, discount), insufficient credits
     401, //expired/invalid token
     404, //store not found
     500
-}
+)
 ```    
 
 === GET /credit   - Retorna a quantidade de créditos que o usuário tem 
@@ -31,16 +31,16 @@ head {
 }
 ```
 ```
-return {
+return (
     200, 
     401, //expired/invalid token
     404, //store not found
     500
-}
+)
 ```
 ```
-200 - {
+200 - (
     double
-}
+)
 ```
 
