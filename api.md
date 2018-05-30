@@ -1,6 +1,6 @@
 
 === POST /purchase  - Registra uma nova compra
-
+```
 head {
     token (string),
     storeid (string),
@@ -9,30 +9,38 @@ head {
     discount (double)
     
 }
-return (
+```
+
+```
+return {
     200, 
     400, //invalid format (cellphone, value, discount), insufficient credits
     401, //expired/invalid token
     404, //store not found
     500
-)
-    
+}
+```    
 
 === GET /credit   - Retorna a quantidade de créditos que o usuário tem 
 
+```
 head {
     token (string),
     storeid (string),
     cellphone (string)
 }
-return (
+```
+```
+return {
     200, 
     401, //expired/invalid token
     404, //store not found
     500
-)
-
-200 - (
+}
+```
+```
+200 - {
     double
-)
+}
+```
 
