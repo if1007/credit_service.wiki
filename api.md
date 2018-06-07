@@ -3,7 +3,6 @@
 ```
 head {
     token (string),
-    storeid (string),
     cellphone (string),
     value (double),
     discount (double)
@@ -26,7 +25,6 @@ return (
 ```
 head {
     token (string),
-    storeid (string),
     cellphone (string)
 }
 ```
